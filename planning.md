@@ -230,4 +230,8 @@ No automated re-classification. Status stays `under_review` until a hypothetical
 - [x] Milestone 3 — Flask + Signal 1 + audit log + GET /log
 - [x] Milestone 4 — Signal 2 + confidence scoring (four test inputs validated)
 - [x] Milestone 5 — Labels, appeals, rate limiting, complete audit log
-- [ ] Milestone 6 — README + portfolio walkthrough (video: user)
+- [x] Milestone 6 — README + portfolio walkthrough (video: user)
+
+
+##Video
+https://www.loom.com/share/9c716aff3c2b465da28122475bde919d
